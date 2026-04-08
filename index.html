@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Биологическое значение двойного оплодотворения</title>
+<style>
+    *{
+        box-sizing:border-box;
+    }
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        color:#fff;
+        background:
+            linear-gradient(rgba(0,0,0,0.62), rgba(0,0,0,0.72)),
+            url('https://images.wallpaperscraft.ru/image/single/paporotnik_listia_rastenie_124437_2560x1080.jpg') center/cover no-repeat fixed;
+        min-height:100vh;
+    }
+    .container{
+        max-width:1100px;
+        margin:0 auto;
+        padding:30px 20px 50px;
+    }
+    h1{
+        text-align:center;
+        font-size:42px;
+        margin-bottom:10px;
+        text-shadow:0 0 12px rgba(255,255,255,0.25);
+    }
+    .subtitle{
+        text-align:center;
+        font-size:20px;
+        margin-bottom:30px;
+        color:#dfffe9;
+    }
+    .intro{
+        max-width:900px;
+        margin:0 auto 30px;
+        background:rgba(255,255,255,0.09);
+        border:1px solid rgba(255,255,255,0.15);
+        border-radius:18px;
+        padding:18px 20px;
+        line-height:1.6;
+        box-shadow:0 0 20px rgba(0,0,0,0.25);
+    }
+    .variant-buttons{
+        display:flex;
+        flex-wrap:wrap;
+        gap:16px;
+        justify-content:center;
+        margin-bottom:30px;
+    }
+    .variant-btn{
+        background:linear-gradient(135deg,#9affbf,#4cff8d);
+        color:#073b1d;
+        border:none;
+        border-radius:16px;
+        padding:16px 28px;
+        font-size:20px;
+        font-weight:700;
+        cursor:pointer;
+        box-shadow:0 8px 25px rgba(76,255,141,0.25);
+        transition:.25s ease;
+    }
+    .variant-btn:hover{
+        transform:translateY(-3px) scale(1.02);
+        box-shadow:0 12px 28px rgba(76,255,141,0.35);
+    }
+    .variant{
+        display:none;
+        background:rgba(8,16,11,0.82);
+        border:1px solid rgba(167,255,198,0.18);
+        border-radius:22px;
+        padding:28px;
+        box-shadow:0 0 25px rgba(0,0,0,0.35);
+        animation:fade .35s ease;
+    }
+    .variant.active{
+        display:block;
+    }
+    @keyframes fade{
+        from{opacity:0; transform:translateY(10px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+    h2{
+        margin-top:0;
+        font-size:30px;
+        color:#aaffc7;
+        text-align:center;
+    }
+    .score{
+        text-align:center;
+        font-size:18px;
+        margin-bottom:24px;
+        color:#e9fff0;
+    }
+    .tasks{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+    .task{
+        background:rgba(255,255,255,0.05);
+        border-radius:18px;
+        padding:18px 18px 16px;
+        border-left:6px solid #6dff9f;
+    }
+    .task-title{
+        font-size:20px;
+        font-weight:700;
+        margin-bottom:10px;
+        color:#ffffff;
+    }
+    .task-text{
+        font-size:18px;
+        line-height:1.65;
+        color:#f1fff6;
+        white-space:pre-line;
+    }
+    .points{
+        margin-top:12px;
+        display:inline-block;
+        background:rgba(109,255,159,0.14);
+        color:#bfffd3;
+        padding:8px 14px;
+        border-radius:999px;
+        font-size:16px;
+        font-weight:700;
+    }
+    .scheme{
+        margin-top:12px;
+        padding:14px;
+        border-radius:14px;
+        background:rgba(0,0,0,0.22);
+        border:1px dashed rgba(180,255,210,0.35);
+        font-size:18px;
+        line-height:1.6;
+        color:#e7fff0;
+    }
+    .note{
+        margin-top:28px;
+        background:rgba(255,255,255,0.08);
+        padding:16px 18px;
+        border-radius:16px;
+        font-size:17px;
+        line-height:1.6;
+        color:#ebfff3;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Биологическое значение двойного оплодотворения</h1>
+    <div class="subtitle">Разноуровневые задания по вариантам</div>
+
+    <div class="intro">
+        <b>Инструкция:</b> выбери один из трёх вариантов и выполни 5 заданий. 
+        Во всех вариантах задания разные по форме: есть работа со схемой, восстановление логики процесса, анализ биологических ситуаций, объяснение ошибок и формулировка вывода. 
+        <br><br>
+        <b>Общее количество баллов в каждом варианте — 10.</b>
+    </div>
+
+    <div class="variant-buttons">
+        <button class="variant-btn" onclick="showVariant('a')">Вариант A</button>
+        <button class="variant-btn" onclick="showVariant('b')">Вариант B</button>
+        <button class="variant-btn" onclick="showVariant('c')">Вариант C</button>
+    </div>
+
+    <div id="variant-a" class="variant active">
+        <h2>Вариант A</h2>
+        <div class="score">Общая сумма: <b>10 баллов</b></div>
+        <div class="tasks">
+
+            <div class="task">
+                <div class="task-title">1. Восстанови биологическую схему</div>
+                <div class="task-text">Заполни пропуски в логической цепочке процесса:
+пыльца → ______ → движение двух спермиев → ______ → образование зародыша и эндосперма</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">2. Найди ошибку в объяснении</div>
+                <div class="task-text">Прочитай утверждение и исправь его:
+«При двойном оплодотворении оба спермия сливаются с яйцеклеткой, поэтому образуются два зародыша».</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">3. Сравнение результатов двух слияний</div>
+                <div class="task-text">Сравни:
+— что образуется после слияния первого спермия;
+— что образуется после слияния второго спермия.
+Ответ оформи в виде двух коротких пунктов.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">4. Объясни биологический смысл</div>
+                <div class="task-text">Почему наличие эндосперма повышает вероятность успешного развития будущего растения?
+Ответ дай в 2–3 предложениях.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">5. Мини-вывод</div>
+                <div class="task-text">Заверши фразу:
+«Двойное оплодотворение имеет большое значение для цветковых растений, потому что…»</div>
+                <div class="points">2 балла</div>
+            </div>
+
+        </div>
+        <div class="note">
+            В этом варианте акцент сделан на понимание основных этапов процесса и их результата.
+        </div>
+    </div>
+
+    <div id="variant-b" class="variant">
+        <h2>Вариант B</h2>
+        <div class="score">Общая сумма: <b>10 баллов</b></div>
+        <div class="tasks">
+
+            <div class="task">
+                <div class="task-title">1. Установи правильную последовательность</div>
+                <div class="task-text">Расположи этапы в правильном порядке:
+1) образование эндосперма
+2) попадание пыльцы на рыльце пестика
+3) прорастание пыльцевой трубки
+4) слияние спермия с яйцеклеткой
+5) движение спермиев к зародышевому мешку</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">2. Работа со словесной схемой</div>
+                <div class="task-text">Продолжи схему и подпиши результат каждого этапа:
+опыление → прорастание пыльцы → ______ → ______</div>
+                <div class="scheme">Нужно указать не только этапы, но и что в итоге образуется.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">3. Объясни причинно-следственную связь</div>
+                <div class="task-text">Почему без прорастания пыльцевой трубки оплодотворение у цветковых растений невозможно?</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">4. Биологическая ситуация</div>
+                <div class="task-text">Представь, что первый спермий достиг яйцеклетки, а второй не смог слиться с центральной клеткой.
+Что произойдёт с развитием семени? Объясни кратко.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">5. Термины в действии</div>
+                <div class="task-text">Составь 2 предложения, правильно используя термины:
+«зигота», «эндосперм», «семязачаток».</div>
+                <div class="points">2 балла</div>
+            </div>
+
+        </div>
+        <div class="note">
+            В этом варианте больше заданий на последовательность, причинно-следственные связи и применение терминов.
+        </div>
+    </div>
+
+    <div id="variant-c" class="variant">
+        <h2>Вариант C</h2>
+        <div class="score">Общая сумма: <b>10 баллов</b></div>
+        <div class="tasks">
+
+            <div class="task">
+                <div class="task-title">1. Построй развёрнутую схему процесса</div>
+                <div class="task-text">Составь полную схему от опыления до образования семени, используя не менее 6 звеньев.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">2. Объясни научную ошибку</div>
+                <div class="task-text">Ученик сказал:
+«Эндосперм нужен только для того, чтобы защищать растение от высыхания».
+Объясни, в чём ошибка этого высказывания.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">3. Анализ преимущества</div>
+                <div class="task-text">Почему двойное оплодотворение считают эволюционным преимуществом цветковых растений?
+Назови не менее двух причин.</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">4. Сравни два биологических результата</div>
+                <div class="task-text">Сравни роль:
+— зародыша;
+— эндосперма.
+Что из них обеспечивает начало новой жизни, а что — её питание?</div>
+                <div class="points">2 балла</div>
+            </div>
+
+            <div class="task">
+                <div class="task-title">5. Сформулируй итог</div>
+                <div class="task-text">Напиши краткий вывод из 3–4 предложений на тему:
+«Биологическое значение двойного оплодотворения».</div>
+                <div class="points">2 балла</div>
+            </div>
+
+        </div>
+        <div class="note">
+            Этот вариант самый сложный: здесь больше анализа, объяснений и самостоятельного вывода.
+        </div>
+    </div>
+</div>
+
+<script>
+function showVariant(letter){
+    const variants = document.querySelectorAll('.variant');
+    variants.forEach(v => v.classList.remove('active'));
+    document.getElementById('variant-' + letter).classList.add('active');
+}
+</script>
+</body>
+</html>
